@@ -55,6 +55,7 @@ Pick your AI assistant and follow the deep-dive setup guide:
 | <img src="https://mcp.directory/clients/chatgpt.png" width="32" alt="ChatGPT" /> | **ChatGPT** | [Setup guide →](https://mcp.directory/clients/chatgpt) |
 | <img src="https://mcp.directory/clients/gemini.png" width="32" alt="Gemini CLI" /> | **Gemini CLI** | [Setup guide →](https://mcp.directory/clients/gemini-cli) |
 | <img src="https://mcp.directory/clients/codex.png" width="32" alt="Codex" /> | **Codex** | [Setup guide →](https://mcp.directory/clients/codex) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Categories
 
